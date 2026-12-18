@@ -2,7 +2,7 @@
   "hero": {
     "background_image": "/assets/images/hero_bg.png",
     "logo": "/assets/images/logo_transparent.png",
-    "title_line1": "Royale par son nom,",
+    "title_line1": "Royale par son nom,&nbsp;",
     "title_line2": "unique par ses saveurs",
     "subtitle": "Découvrez notre cuisine française savoureuse dans un cadre majestueux au cœur de Cergy-Port.",
     "reservation_url": "https://reservation.dish.co/widget/hydra-e025b23d-362b-4d54-89ee-29dfd908bef2",
